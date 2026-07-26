@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Mentor Challenges — Swapnil Markal</title>
+  <meta name="description" content="Frontend Mentor challenge solutions by Swapnil Markal — HTML, CSS & JS builds across Newbie to Advanced difficulty." />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="logo">SM<span class="accent">_</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">about</a>
+        <a href="index.html#experience">experience</a>
+        <a href="index.html#skills">skills</a>
+        <a href="index.html#projects">projects</a>
+        <a href="frontend-mentor.html" style="color: var(--accent);">challenges</a>
+        <a href="index.html#contact">contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle color theme">
+          <i id="themeIcon" class="fas fa-moon"></i>
+        </button>
+        <a href="mailto:markalswapnil10@gmail.com" class="icon-btn" title="Email" aria-label="Email Swapnil"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/swapnilmarkal" target="_blank" rel="noopener" class="icon-btn" title="GitHub" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero reveal">
+      <p class="eyebrow" style="text-align:center;">// frontend mentor</p>
+      <h1>Challenge solutions</h1>
+      <p>A running log of <a href="https://www.frontendmentor.io" target="_blank" rel="noopener" style="color:var(--accent-2);">Frontend Mentor</a> challenges — real briefs, real constraints, built and shipped. Dummy data below, swap in your real solutions.</p>
+
+      <div class="fm-stats">
+        <div class="fact"><div class="num">6</div><div class="label">Challenges shipped</div></div>
+        <div class="fact"><div class="num">4</div><div class="label">Difficulty tiers</div></div>
+        <div class="fact"><div class="num">100%</div><div class="label">Pixel-matched</div></div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="fm-filters" id="fmFilters">
+          <button class="fm-filter-btn active" data-filter="all">All</button>
+          <button class="fm-filter-btn" data-filter="newbie">Newbie</button>
+          <button class="fm-filter-btn" data-filter="junior">Junior</button>
+          <button class="fm-filter-btn" data-filter="intermediate">Intermediate</button>
+          <button class="fm-filter-btn" data-filter="advanced">Advanced</button>
+        </div>
+
+        <div class="fm-grid" id="fmGrid">
+
+          <div class="fm-card" data-difficulty="newbie">
+            <div class="fm-preview-body"><i class="fas fa-qrcode"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty newbie">Newbie</span></div>
+              <h3>QR Code Component</h3>
+              <p>A single static component challenge — focused on clean spacing, shadows, and precise typography from a Figma spec.</p>
+              <div class="tech-stack"><span>HTML</span><span>CSS</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fm-card" data-difficulty="newbie">
+            <div class="fm-preview-body"><i class="fas fa-chart-simple"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty newbie">Newbie</span></div>
+              <h3>Stats Preview Card</h3>
+              <p>Two-column responsive layout with a color-overlay image panel — practice with Flexbox and mobile-first breakpoints.</p>
+              <div class="tech-stack"><span>HTML</span><span>CSS</span><span>Flexbox</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fm-card" data-difficulty="newbie">
+            <div class="fm-preview-body"><i class="fas fa-star"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty newbie">Newbie</span></div>
+              <h3>Interactive Rating Component</h3>
+              <p>A small stateful UI — select a rating, submit, and swap to a thank-you view. First taste of vanilla JS state handling.</p>
+              <div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fm-card" data-difficulty="junior">
+            <div class="fm-preview-body"><i class="fas fa-box"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty junior">Junior</span></div>
+              <h3>Product Preview Card</h3>
+              <p>E-commerce card component with hover states and price formatting — attention to detail on type scale and color contrast.</p>
+              <div class="tech-stack"><span>HTML</span><span>CSS</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fm-card" data-difficulty="intermediate">
+            <div class="fm-preview-body"><i class="fas fa-comments"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty intermediate">Intermediate</span></div>
+              <h3>Testimonials Grid Section</h3>
+              <p>A five-card asymmetric CSS Grid layout with named grid areas — the real challenge was matching the design at every breakpoint.</p>
+              <div class="tech-stack"><span>HTML</span><span>CSS Grid</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fm-card" data-difficulty="advanced">
+            <div class="fm-preview-body"><i class="fas fa-cart-shopping"></i></div>
+            <div class="fm-card-body">
+              <div class="fm-badge-row"><span class="fm-difficulty advanced">Advanced</span></div>
+              <h3>E-commerce Product Page</h3>
+              <p>Full product page with an image lightbox, cart state, and quantity controls — the most involved build in this set, done in React.</p>
+              <div class="tech-stack"><span>React</span><span>JavaScript</span><span>CSS</span></div>
+              <div class="card-actions">
+                <a class="btn btn-outline" href="https://github.com/swapnilmarkal" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                <a class="btn btn-outline" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> Live</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span id="year"></span>
+    <div class="socials">
+      <a href="mailto:markalswapnil10@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/swapnilmarkal" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/swapnilmarkal/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+  <script src="frontend-mentor.js"></script>
+</body>
+
+</html>
